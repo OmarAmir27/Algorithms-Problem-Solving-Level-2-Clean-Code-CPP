@@ -1,0 +1,235 @@
+# ============================================================================
+# Course 5 Problem Solving - Professional .gitignore Configuration
+# ============================================================================
+
+# ---- Compiled Object Files ----
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.exp
+
+# ---- Debug & Symbol Files ----
+*.pdb
+*.dSYM/
+*.su
+*.gch
+*.gch.*
+*.stackdump
+
+# ---- Executable Binaries (Problem Solutions) ----
+/multiplication_table
+/primes_to_n
+/perfect_number_check
+/perfect_numbers_up_to_n
+/reverse_digits
+/sum_of_digits
+/reverse_number
+/digit_frequency_single
+/digit_frequency_all
+/digits_in_order
+/palindrome_number_check
+/inverted_pattern
+/normal_pattern
+/inverted_letter_pattern
+/letter_pattern
+/words_AAA_to_ZZZ
+/guess_password
+/encrypt_decrypt_name
+/random_number_demo
+/random_character_generator
+/generate_keys
+/count_repeats_array
+/random_array_print
+/random_array_max
+/random_array_min_max
+/sum_array
+/copy_array
+/sum_average_array
+/copy_primes_array
+/add_two_arrays
+/shuffle_array
+/reverse_array
+/generate_random_keys
+/search_in_array
+/contains_in_array
+/dynamic_array_input
+/copy_array_dynamic
+/copy_odd_numbers
+/copy_prime_numbers
+/copy_distinct_numbers
+/palindrome_array_check
+/count_odd_numbers
+/count_even_numbers
+/count_nonnegative_numbers
+/count_negative_numbers
+/absolute_value
+/round_function
+/floor_function
+/ceiling_function
+/sqrt_function
+
+# ---- IDE & Editor Files ----
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.sln
+
+# Code::Blocks
+*.cbp
+*.depend
+*.layout
+*.o.log
+
+# JetBrains IDEs (CLion, IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+cmake-build-debug/
+cmake-build-release/
+
+# Qt Creator
+.qmake.stash
+*.pro.user
+
+# Apple Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.swiftpm
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+*~
+.vim/
+
+# Nano
+.nano_history
+
+# ---- Build & Compilation Artifacts ----
+/build/
+/cmake-build-debug/
+/cmake-build-release/
+/dist/
+/bin/
+/lib/
+*.cmake
+CMakeCache.txt
+CMakeFiles/
+Makefile
+
+# ---- OS-Specific Files ----
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.localized
+
+# Windows
+Thumbs.db
+thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.X11-unix
+.Xauthority
+
+# ---- Temporary & Log Files ----
+*.log
+*.log.*
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+*.swp
+*.swo
+*.orig
+.cache/
+.tmp/
+
+# ---- Dependency & Package Files ----
+node_modules/
+.npm
+.yarn
+vcpkg_installed/
+
+# ---- Documentation Build Files ----
+/site/
+/docs/_build/
+/docs/html/
+/docs/latex/
+__pycache__/
+*.pyc
+
+# ---- Generated Output Files ----
+*.out
+output.txt
+results.txt
+debug.txt
+
+# ---- Environment Files ----
+.env
+.env.local
+.env.*.local
+.venv
+env/
+venv/
+
+# ---- Runtime State Files ----
+.DS_Store
+.AppleDouble
+.LSOverride
+*.pid
+*.seed
+*.pid.lock
+
+# ---- CI/CD & Testing ----
+.travis.yml
+.github/workflows/*
+coverage/
+.coverage
+*.cover
+htmlcov/
+
+# ---- Misc Project Files ----
+.project
+.classpath
+.c9/
+*.njsproj
+*.jsproj
+*.sln.docstates
+
+# ---- Notes & TODO Files ----
+notes.md
+TODO.md
+NOTES.txt
+*.todo
+
+# ---- Backup Files ----
+*.backup~
+*.orig
+*.bak
+
+# ============================================================================
+# END .gitignore
+# ============================================================================
